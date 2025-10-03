@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau Remplissable</title>
+    <link rel="stylesheet" href="cv.css">
+</head>
+<body>
+    <h1>Informations Utilisateur</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>Noms</th>
+                <th>Prénoms</th>
+                <th>Domaines</th>
+                <th>Âge</th>
+            </tr>
+        </thead>
+        <tbody>
+            <script>
+                for (let i = 0; i < 15; i++) {
+                    document.write(`
+                    <tr>
+                        <td><input type="text" ></td>
+                        <td><input type="text" ></td>
+                        <td><input type="text" ></td>
+                        <td><input type="number" ></td>
+                    </tr>
+                    `);
+                }
+            </script>
+        </tbody>
+    </table>
+</body>
+</html>

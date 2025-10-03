@@ -1,0 +1,39 @@
+body {
+    background-color: magenta;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    margin: 0;
+    justify-content: space-between;
+}
+
+.upper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+}
+
+.flash {
+    font-size: 24px;
+    color: white;
+    font-weight: bold;
+    animation: flash 1s infinite alternate;
+}
+
+@keyframes flash {
+    0% { opacity: 1; }
+    100% { opacity: 0; }
+}
+
+.lower {
+    display: flex;
+    height: 50vh;
+    justify-content: space-between;
+}
+
+.lower img {
+    width: 33.3%;
+    height: 100%;
+    object-fit: cover;
+}
